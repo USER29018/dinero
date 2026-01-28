@@ -1,0 +1,59 @@
+{
+  "name": "pirex",
+  "version": "1.0.0",
+  "description": "CVX derivatives",
+  "main": "index.js",
+  "scripts": {
+    "lint-sol": "solhint \"contracts/*.sol\"",
+    "lint-ts": "eslint \"./test/**/*.ts\"",
+    "lint": "npm run lint-sol && npm run lint-ts",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "prepare": "husky install",
+    "forge-test": "scripts/forgeTest.sh"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/redacted-cartel/pirex.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/redacted-cartel/pirex/issues"
+  },
+  "homepage": "https://github.com/redacted-cartel/pirex#readme",
+  "devDependencies": {
+    "@nomiclabs/hardhat-ethers": "^2.0.4",
+    "@nomiclabs/hardhat-etherscan": "^3.0.4",
+    "@nomiclabs/hardhat-waffle": "^2.0.2",
+    "@typechain/ethers-v5": "^9.0.0",
+    "@typechain/hardhat": "^4.0.0",
+    "@types/bluebird": "^3.5.36",
+    "@types/lodash": "^4.14.179",
+    "@types/mocha": "^9.1.0",
+    "@typescript-eslint/eslint-plugin": "^5.12.0",
+    "@typescript-eslint/parser": "^5.12.0",
+    "bluebird": "^3.7.2",
+    "chai": "^4.3.6",
+    "eslint": "^8.9.0",
+    "ethereum-waffle": "^3.4.0",
+    "ethers": "^5.5.4",
+    "hardhat": "^2.8.3",
+    "hardhat-gas-reporter": "^1.0.8",
+    "husky": "^7.0.4",
+    "prettier": "^2.5.1",
+    "prettier-plugin-solidity": "^1.0.0-beta.19",
+    "solidity-coverage": "^0.7.20",
+    "ts-node": "^10.4.0",
+    "typechain": "^7.0.0",
+    "typescript": "^4.5.5"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^4.4.2",
+    "@openzeppelin/contracts-upgradeable": "^4.4.2",
+    "@rari-capital/solmate": "github:Rari-Capital/solmate#e7deddf",
+    "bignumber.js": "^9.0.2",
+    "dotenv": "^15.0.0",
+    "solhint": "^3.3.7"
+  }
+}
